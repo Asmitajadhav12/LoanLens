@@ -1,0 +1,8 @@
+group_by,group,n,actual_default_rate,mean_predicted_risk,calibration_gap,approval_rate,bad_approval_rate,good_rejection_rate,within_group_auc
+employment,Business,688,0.0814,0.0846,0.0032,0.9884,0.0721,0.125,0.7724
+employment,Gig worker,399,0.1629,0.1577,-0.0052,0.9398,0.1173,0.125,0.8637
+employment,Salaried,2179,0.0854,0.0937,0.0083,0.9826,0.0738,0.2632,0.7661
+employment,Self-employed,734,0.1131,0.1151,0.002,0.9755,0.0978,0.2778,0.7832
+city_tier,1,1857,0.0937,0.0984,0.0047,0.9844,0.0826,0.2069,0.7665
+city_tier,2,1317,0.0987,0.1062,0.0075,0.9719,0.0789,0.2162,0.8259
+city_tier,3,826,0.1041,0.1055,0.0014,0.9734,0.0858,0.2273,0.7767

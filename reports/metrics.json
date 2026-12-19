@@ -1,0 +1,11 @@
+{
+  "n_train": 4000,
+  "n_test": 1500,
+  "default_rate": 0.0975,
+  "rate_best_single_r2": 0.9604806303977966,
+  "rate_blend_r2": 0.9616849688753559,
+  "default_best_single_auc": 0.7875438596491228,
+  "default_blend_auc": 0.78895873286455,
+  "default_blend_gini": 0.5779174657291,
+  "projected_leaderboard": 76.9801217302228
+}
